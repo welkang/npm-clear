@@ -21,6 +21,6 @@
   "homepage": "https://github.com/welkang/npm-clear#readme",
   "dependencies": {
     "commander": "^2.20.0",
-    "rimraf": "^2.6.3"
+    "rimraf": "^6.1.3"
   }
 }
